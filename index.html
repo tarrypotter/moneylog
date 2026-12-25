@@ -1682,7 +1682,7 @@ function backNav(depth, closeTop){
     while(depth()>n && g++<8) closeTop();
     sync();
   });
-  function later(){ setTimeout(sync,0); }
+  function later(){ setTimeout(sync,0); setTimeout(sync,90); }
   ['click','keyup','change','submit'].forEach(function(t){ document.addEventListener(t,later,true); });
   later();
   return sync;

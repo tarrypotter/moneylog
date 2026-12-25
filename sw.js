@@ -1,5 +1,5 @@
 /* 머니로그 — offline cache (moneylog scope only) */
-const CACHE = 'moneylog-v2-r2';
+const CACHE = 'moneylog-v2-r3';
 const CORE = [
   './', './index.html', './manifest.json',
   './apple-touch-icon.png', './icon-192.png', './icon-512.png',

@@ -1,6 +1,6 @@
 /* 머니로그 — 오프라인 캐시 (이 폴더의 요청만 다룬다)
    화면은 네트워크 먼저, 끊기면 캐시. 아이콘은 캐시 먼저. 글꼴은 버전이 박힌 주소라 한 번 받으면 그대로 쓴다. */
-const VERSION = '3.0.0';
+const VERSION = '3.1.0';
 const CACHE = 'moneylog-shell-' + VERSION;
 const LIB = 'mlog-lib-1';
 const FONT = 'https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/';
